@@ -107,13 +107,12 @@ function SessionPanel({
 
       <div id={mobile ? 'mobile-profile-card' : 'sidebar-profile-card'} className="flex items-center justify-between gap-2 px-2 pt-2">
         <div className="flex min-w-0 items-center gap-3">
-          <span
+          <img
             id={mobile ? undefined : 'sidebar-user-avatar'}
-            aria-hidden="true"
-            className="inline-flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary-soft text-xs font-bold uppercase text-primary"
-          >
-            {user.username.slice(0, 2)}
-          </span>
+            src="/images/avatar-dummy.svg"
+            alt=""
+            className="size-9 shrink-0 rounded-lg"
+          />
           <div className="min-w-0">
             <p id={mobile ? undefined : 'sidebar-user-username'} className="truncate text-sm font-semibold">
               {user.username}
